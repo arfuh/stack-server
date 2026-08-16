@@ -1,0 +1,16 @@
+{
+  "name": "sol-stack-validator",
+  "version": "0.1.0",
+  "description": "Server-side replay validation for Sol Stack — step 1 of the backend roadmap.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "pg": "^8.11.5",
+    "dotenv": "^16.4.5"
+  }
+}
